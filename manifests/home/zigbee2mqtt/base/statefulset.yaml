@@ -87,7 +87,7 @@ spec:
         #   successThreshold: 2
         #   periodSeconds: 10
       - name: zigbee2mqtt
-        image: docker.io/koenkk/zigbee2mqtt:latest@sha256:8350fc84ce67a7c905b7513253d6fe76d177624d1e7d77df07669845e1d8b841
+        image: docker.io/koenkk/zigbee2mqtt:latest@sha256:e1e52494f785995dcfb71ee34c0acbc01e0e99c566f4d5b7e17f84bc9d8f7ead
         env:
         - name: ZIGBEE2MQTT_DATA
           value: /opt/zigbee-nfs
