@@ -80,7 +80,7 @@ spec:
         - name: esphome-tls
           mountPath: /opt/esphome-tls
       - name: esphome
-        image: docker.io/esphome/esphome:latest@sha256:f3956e2a4f5ef2516d2986d29840272e24f367e23ffb4b2aa81eee036defd31d
+        image: docker.io/esphome/esphome:latest@sha256:d25a5110062c9497d3b209c22f9999b549dda6a9b75074db6b0d7b5f51cd1814
         volumeMounts:
         - name: nfs-volume
           mountPath: /config
